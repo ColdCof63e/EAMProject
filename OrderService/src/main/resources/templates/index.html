@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Place Order</title>
+</head>
+<body>
+<h2>Place Order</h2>
+
+<form th:action="@{/stock}" method="post" th:object="${order}"> 
+
+    <label>Stock Symbol:</label>
+    <input th:field="*{tickerSymbol}" /><br/><br/>
+    
+    <label>Stock Name:</label>
+    <input th:field="*{stockName}" /><br/><br/>
+    
+    <label>Stock Quote Price:</label>
+    <input th:field="*{quotePrice}" /><br/><br/>
+    
+    <label>Stock Open Price:</label>
+    <input th:field="*{openPrice}" /><br/><br/>
+    
+    <label>Stock Close Price:</label>
+    <input th:field="*{closePrice}" /><br/><br/>
+
+    <label>Quantity:</label>
+    <input type = "text" th:field="*{volume}"/><br/><br/>
+    
+    <label>Stock Bid Price:</label>
+    <input th:field="*{bid}" /><br/><br/>
+    
+    <label>Stock Ask Price:</label>
+    <input th:field="*{ask}" /><br/><br/>
+
+    <button type="submit">Submit Order</button>
+</form>
+
+</body>
+</html>
